@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.21</title>
-      <pubDate>Wed, 02 Dec 2026 12:32:15 GMT</pubDate>
-      <sparkle:version>680</sparkle:version>
-      <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.22</title>
+      <pubDate>Thu, 03 Dec 2026 01:41:00 GMT</pubDate>
+      <sparkle:version>681</sparkle:version>
+      <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Cleans up old images: the search engine no longer re-downloads itself, and old computer images are removed</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.21/Hummingbird-0.1.21.dmg" length="16060604" type="application/octet-stream" sparkle:edSignature="6m82X2Fw1x9iDtbOk6wB1g+zPeCrM0zvM6b9OwKL/9ngmf7f/R40PPA635SBuVGGYVn8wSy6hohZ4yL4mBHKCQ=="/>
+      <description><![CDATA[<p>A sleeping computer keeps only its files, not a whole stopped machine</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.22/Hummingbird-0.1.22.dmg" length="16066305" type="application/octet-stream" sparkle:edSignature="blR3nsIPMsmryld0br7i6KUulJZI4FrFq2hu+TXmjLsuH3kJhWP5M47BxnsEf2xv7m6sFQgY9W1v07E/udVNDQ=="/>
     </item>
   </channel>
 </rss>
