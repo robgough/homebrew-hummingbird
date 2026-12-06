@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.22</title>
-      <pubDate>Thu, 03 Dec 2026 01:41:00 GMT</pubDate>
-      <sparkle:version>681</sparkle:version>
-      <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.24</title>
+      <pubDate>Sun, 06 Dec 2026 01:48:06 GMT</pubDate>
+      <sparkle:version>732</sparkle:version>
+      <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A sleeping computer keeps only its files, not a whole stopped machine</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.22/Hummingbird-0.1.22.dmg" length="16066305" type="application/octet-stream" sparkle:edSignature="blR3nsIPMsmryld0br7i6KUulJZI4FrFq2hu+TXmjLsuH3kJhWP5M47BxnsEf2xv7m6sFQgY9W1v07E/udVNDQ=="/>
+      <description><![CDATA[<p>Meetings: Meet now for a call or a solo voice note, with a live transcript and optional video. Pick your own mic and camera.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.24/Hummingbird-0.1.24.dmg" length="32962175" type="application/octet-stream" sparkle:edSignature="MMVoQ9zRcaDhhgOiKzhHMY8M9bdaYJ9OEBv3l48Cn3/FBL/ATUVe+3h5qi38BhWnNWWfcvALTdpZ2F0Ov/StBQ=="/>
     </item>
   </channel>
 </rss>
