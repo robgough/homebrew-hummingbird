@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.24</title>
-      <pubDate>Sun, 06 Dec 2026 01:48:06 GMT</pubDate>
-      <sparkle:version>732</sparkle:version>
-      <sparkle:shortVersionString>0.1.24</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.25</title>
+      <pubDate>Mon, 07 Dec 2026 02:20:24 GMT</pubDate>
+      <sparkle:version>757</sparkle:version>
+      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Meetings: Meet now for a call or a solo voice note, with a live transcript and optional video. Pick your own mic and camera.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.24/Hummingbird-0.1.24.dmg" length="32962175" type="application/octet-stream" sparkle:edSignature="MMVoQ9zRcaDhhgOiKzhHMY8M9bdaYJ9OEBv3l48Cn3/FBL/ATUVe+3h5qi38BhWnNWWfcvALTdpZ2F0Ov/StBQ=="/>
+      <description><![CDATA[<p>New channel sidebar: the activity chart, a live-meeting strip and what needs you, then tabs for Activity, Files, People and Automations. Meeting notes are saved as a file in the conversation's files. A meeting with nobody left says Ending… with Rejoin, and once ended links its notes and transcript. Agents answer when you name them aloud in a meeting. Switch camera, including Continuity and external cameras. Calls connect reliably when people join at the same moment.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.25/Hummingbird-0.1.25.dmg" length="33203049" type="application/octet-stream" sparkle:edSignature="7t6DGBuXezLFaDpxVHouzI4nY56uUuII8S57KqjN+Tu5Db2vBR+Rcq5KIkWufKpPoDYIMx55gAUPOQ3yw16DDA=="/>
     </item>
   </channel>
 </rss>
