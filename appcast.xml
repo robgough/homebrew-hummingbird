@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.25</title>
-      <pubDate>Mon, 07 Dec 2026 02:20:24 GMT</pubDate>
-      <sparkle:version>757</sparkle:version>
-      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.26</title>
+      <pubDate>Tue, 08 Dec 2026 06:08:59 GMT</pubDate>
+      <sparkle:version>776</sparkle:version>
+      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>New channel sidebar: the activity chart, a live-meeting strip and what needs you, then tabs for Activity, Files, People and Automations. Meeting notes are saved as a file in the conversation's files. A meeting with nobody left says Ending… with Rejoin, and once ended links its notes and transcript. Agents answer when you name them aloud in a meeting. Switch camera, including Continuity and external cameras. Calls connect reliably when people join at the same moment.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.25/Hummingbird-0.1.25.dmg" length="33203049" type="application/octet-stream" sparkle:edSignature="7t6DGBuXezLFaDpxVHouzI4nY56uUuII8S57KqjN+Tu5Db2vBR+Rcq5KIkWufKpPoDYIMx55gAUPOQ3yw16DDA=="/>
+      <description><![CDATA[<p>Chief can now run the workspace: make and change channels, add people, invite, change roles and settings, asking you first for anything risky. When another agent asks Chief on your behalf, Chief asks you in your DM. Agents' messages to each other show as a quiet line you can open. Agents' options fold away once you reply some other way, and typing an option picks it. A turn that stops at its limit says so, with Carry on.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.26/Hummingbird-0.1.26.dmg" length="33221322" type="application/octet-stream" sparkle:edSignature="b5bIdhoIDA3pkML5Zpnp5QJTccdWsHQJl8pDpy2AOQGdA48nCucYoAxHaKV3UcH6yGUKIVRwZ0uWOyW1YqmCCw=="/>
     </item>
   </channel>
 </rss>
