@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.26</title>
-      <pubDate>Tue, 08 Dec 2026 06:08:59 GMT</pubDate>
-      <sparkle:version>776</sparkle:version>
-      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.27</title>
+      <pubDate>Wed, 09 Dec 2026 04:07:25 GMT</pubDate>
+      <sparkle:version>788</sparkle:version>
+      <sparkle:shortVersionString>0.1.27</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Chief can now run the workspace: make and change channels, add people, invite, change roles and settings, asking you first for anything risky. When another agent asks Chief on your behalf, Chief asks you in your DM. Agents' messages to each other show as a quiet line you can open. Agents' options fold away once you reply some other way, and typing an option picks it. A turn that stops at its limit says so, with Carry on.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.26/Hummingbird-0.1.26.dmg" length="33221322" type="application/octet-stream" sparkle:edSignature="b5bIdhoIDA3pkML5Zpnp5QJTccdWsHQJl8pDpy2AOQGdA48nCucYoAxHaKV3UcH6yGUKIVRwZ0uWOyW1YqmCCw=="/>
+      <description><![CDATA[<p>Hummingbird 0.1.27.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.27/Hummingbird-0.1.27.dmg" length="33343273" type="application/octet-stream" sparkle:edSignature="n0Pb4oDUZ5rs340ZrlEyhCrYgHc805JFje50sqP8/EGtOVnuzGBT+7pusl2gMe1KjtMQrSQipPSJjK0XZJWtBg=="/>
     </item>
   </channel>
 </rss>
