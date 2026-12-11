@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.27</title>
-      <pubDate>Wed, 09 Dec 2026 04:07:25 GMT</pubDate>
-      <sparkle:version>788</sparkle:version>
-      <sparkle:shortVersionString>0.1.27</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.28</title>
+      <pubDate>Fri, 11 Dec 2026 18:06:20 GMT</pubDate>
+      <sparkle:version>796</sparkle:version>
+      <sparkle:shortVersionString>0.1.28</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hummingbird 0.1.27.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.27/Hummingbird-0.1.27.dmg" length="33343273" type="application/octet-stream" sparkle:edSignature="n0Pb4oDUZ5rs340ZrlEyhCrYgHc805JFje50sqP8/EGtOVnuzGBT+7pusl2gMe1KjtMQrSQipPSJjK0XZJWtBg=="/>
+      <description><![CDATA[<p>⌘F finds in a conversation and in an open file; search matches the start of words</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.28/Hummingbird-0.1.28.dmg" length="33504310" type="application/octet-stream" sparkle:edSignature="lFE1dX/M3J+hivXcUNEHJFS0RslKOESkd3dPhzUSxt4sFVz+mFCYjcsxiqAVy3EdUCA4J8aE2wW6QYVgHcHOCw=="/>
     </item>
   </channel>
 </rss>
