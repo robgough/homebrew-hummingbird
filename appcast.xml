@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.38</title>
-      <pubDate>Wed, 16 Dec 2026 12:57:54 GMT</pubDate>
-      <sparkle:version>840</sparkle:version>
-      <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.39</title>
+      <pubDate>Wed, 16 Dec 2026 14:03:17 GMT</pubDate>
+      <sparkle:version>845</sparkle:version>
+      <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hummingbird 0.1.38.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.38/Hummingbird-0.1.38.dmg" length="34002760" type="application/octet-stream" sparkle:edSignature="zRfibOdtCplAevp/XEIKvht7JfA/oPX6H8KLxabJab/kzA6ni0vc/AxWkH39m5cj2T6FfCiBTr7THcClxG0+AQ=="/>
+      <description><![CDATA[<p>Hummingbird 0.1.39.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.39/Hummingbird-0.1.39.dmg" length="34015161" type="application/octet-stream" sparkle:edSignature="Rqwow7tQuwYz+/e75sPkaN/nbLMGqToujxPq0D/z5JPv5e0vAKZfY/MT6eG8HugWpb08FiSyO5Ln6aq9Xa7/CQ=="/>
     </item>
   </channel>
 </rss>
