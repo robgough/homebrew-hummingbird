@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.39</title>
-      <pubDate>Wed, 16 Dec 2026 14:03:17 GMT</pubDate>
-      <sparkle:version>845</sparkle:version>
-      <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.40</title>
+      <pubDate>Wed, 16 Dec 2026 14:33:21 GMT</pubDate>
+      <sparkle:version>847</sparkle:version>
+      <sparkle:shortVersionString>0.1.40</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hummingbird 0.1.39.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.39/Hummingbird-0.1.39.dmg" length="34015161" type="application/octet-stream" sparkle:edSignature="Rqwow7tQuwYz+/e75sPkaN/nbLMGqToujxPq0D/z5JPv5e0vAKZfY/MT6eG8HugWpb08FiSyO5Ln6aq9Xa7/CQ=="/>
+      <description><![CDATA[<p>Renaming an agent now updates it everywhere and redraws its face from the new name. The workspace's assistant wears a bow tie.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.40/Hummingbird-0.1.40.dmg" length="34022682" type="application/octet-stream" sparkle:edSignature="Rm/AYXv6aiaI8Xv5chWs/iVoAG4ZbkZFV2R4mwrJYszO54wM2mSoQiduZ53IPffQopP4TSq7XuA+KeiDzGupCQ=="/>
     </item>
   </channel>
 </rss>
