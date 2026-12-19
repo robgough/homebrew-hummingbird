@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.41</title>
-      <pubDate>Thu, 17 Dec 2026 23:26:31 GMT</pubDate>
-      <sparkle:version>850</sparkle:version>
-      <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.42</title>
+      <pubDate>Sat, 19 Dec 2026 10:50:00 GMT</pubDate>
+      <sparkle:version>857</sparkle:version>
+      <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Hummingbird 0.1.41.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.41/Hummingbird-0.1.41.dmg" length="33938342" type="application/octet-stream" sparkle:edSignature="pt81sL9/b0PQRV3HhPuf7qPi8yj+RkZCFcMynHYpSKWSJ8phMkv83LbhYALcSvaAEf2VymvBv4UKTfrZEiD1BA=="/>
+      <description><![CDATA[<p>Your assistant can read Fastmail as well as Google, and Settings &gt; Profile says what it's reading. Tap to go up to the first new message.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.42/Hummingbird-0.1.42.dmg" length="34181359" type="application/octet-stream" sparkle:edSignature="Qnz7fHtW2FXFh9ND2H/wE0NUK7AKkWp2u7J1yDetD01kpdQrTcsQ1JUoTJfgyIy2pIY8+eHv7prY81KnYgsZAw=="/>
     </item>
   </channel>
 </rss>
