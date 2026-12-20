@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.42</title>
-      <pubDate>Sat, 19 Dec 2026 10:50:00 GMT</pubDate>
-      <sparkle:version>857</sparkle:version>
-      <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.43</title>
+      <pubDate>Sun, 20 Dec 2026 17:40:09 GMT</pubDate>
+      <sparkle:version>862</sparkle:version>
+      <sparkle:shortVersionString>0.1.43</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Your assistant can read Fastmail as well as Google, and Settings &gt; Profile says what it's reading. Tap to go up to the first new message.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.42/Hummingbird-0.1.42.dmg" length="34181359" type="application/octet-stream" sparkle:edSignature="Qnz7fHtW2FXFh9ND2H/wE0NUK7AKkWp2u7J1yDetD01kpdQrTcsQ1JUoTJfgyIy2pIY8+eHv7prY81KnYgsZAw=="/>
+      <description><![CDATA[<p>When an agent asks for a sign-in, choose it from 1Password. The password is forgotten after it's used, and the site stays signed in.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.43/Hummingbird-0.1.43.dmg" length="34080362" type="application/octet-stream" sparkle:edSignature="TpK3P/XwRcKaQMjrd0FiF1YSWm+7yM3nv3+WL353WuFcfJikyOe320f61dNKI0GjdWQYQleW273ARW54e0HFAA=="/>
     </item>
   </channel>
 </rss>
