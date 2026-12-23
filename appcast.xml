@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.46</title>
-      <pubDate>Wed, 23 Dec 2026 15:43:16 GMT</pubDate>
-      <sparkle:version>928</sparkle:version>
-      <sparkle:shortVersionString>0.1.46</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.47</title>
+      <pubDate>Wed, 23 Dec 2026 19:45:33 GMT</pubDate>
+      <sparkle:version>936</sparkle:version>
+      <sparkle:shortVersionString>0.1.47</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Write emails and social posts together with an agent: edit by hand or ask, approve it, and it goes when you say. Drafts have their own place, and a post can have a version for LinkedIn, Bluesky and X.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.46/Hummingbird-0.1.46.dmg" length="35113377" type="application/octet-stream" sparkle:edSignature="oVVatS0kj0q2DMyi5sDOP95TG4fT+vTvboXuT/VhVdLo32Ml6PNtpcJal4ZMxP2bFKcOsOatgZvjj7xBkGwkAg=="/>
+      <description><![CDATA[<p>Updates now install: press Restart in the sidebar, or leave it and Hummingbird updates itself when nobody's using the Mac. Each chat keeps its own unsent message, even through a crash. Command-1 to 9 switch workspace.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.47/Hummingbird-0.1.47.dmg" length="35134527" type="application/octet-stream" sparkle:edSignature="xgZXJ2iLT4Jtyd30cwEiD9MPYOLpU8R+V+hsa6Ok7ApX3HUjemhZC2+FbTTXZJ1Pqr5ClUuv8fgoR3XRpxrXCQ=="/>
     </item>
   </channel>
 </rss>
