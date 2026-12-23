@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.47</title>
-      <pubDate>Wed, 23 Dec 2026 19:45:33 GMT</pubDate>
-      <sparkle:version>936</sparkle:version>
-      <sparkle:shortVersionString>0.1.47</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.48</title>
+      <pubDate>Wed, 23 Dec 2026 21:38:47 GMT</pubDate>
+      <sparkle:version>939</sparkle:version>
+      <sparkle:shortVersionString>0.1.48</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Updates now install: press Restart in the sidebar, or leave it and Hummingbird updates itself when nobody's using the Mac. Each chat keeps its own unsent message, even through a crash. Command-1 to 9 switch workspace.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.47/Hummingbird-0.1.47.dmg" length="35134527" type="application/octet-stream" sparkle:edSignature="xgZXJ2iLT4Jtyd30cwEiD9MPYOLpU8R+V+hsa6Ok7ApX3HUjemhZC2+FbTTXZJ1Pqr5ClUuv8fgoR3XRpxrXCQ=="/>
+      <description><![CDATA[<p>Draft cards show the right email when you have several workspaces open.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.48/Hummingbird-0.1.48.dmg" length="35138132" type="application/octet-stream" sparkle:edSignature="iC+rGXSKRESX2Ih05L3KCScFUBamhNj0FI8WP/JhJ04dA0s3Kq0AsCVRfpV6viQxy//OeKI+TyWHvF/e9Dz+AA=="/>
     </item>
   </channel>
 </rss>
