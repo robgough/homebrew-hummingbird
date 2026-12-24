@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.50</title>
-      <pubDate>Thu, 24 Dec 2026 14:27:43 GMT</pubDate>
-      <sparkle:version>956</sparkle:version>
-      <sparkle:shortVersionString>0.1.50</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.51</title>
+      <pubDate>Thu, 24 Dec 2026 15:45:58 GMT</pubDate>
+      <sparkle:version>962</sparkle:version>
+      <sparkle:shortVersionString>0.1.51</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Settings › Usage now shows what's using your AI allowance: each routine and agent, and each provider's model with its cost and speed. Agents can sign in to more sites, including ones like Reddit, by clicking the field they see and letting the vault fill it in.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.50/Hummingbird-0.1.50.dmg" length="35618083" type="application/octet-stream" sparkle:edSignature="/MqoCu6plR7NceSRafw9g+ltR0zi23xO3YbcyLHFruu5JZhgpigg1LtOwOc3tYkm5vCSKoKhxUzQ9DoGmUupCQ=="/>
+      <description><![CDATA[<p>Signing in is now a chat with Juno, and works better with password managers. Fixes a crash on iPhone and iPad while an agent was working, and the sidebar there now follows your text size.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.51/Hummingbird-0.1.51.dmg" length="35639855" type="application/octet-stream" sparkle:edSignature="brG49FMVOrcNtjfSdXFuQA4SeDLl+N2Ttpf2jzySLNbROcthPkHlJl7TDniCSfM/kYBK10bplUelDYoRoZqLBw=="/>
     </item>
   </channel>
 </rss>
