@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.49</title>
-      <pubDate>Thu, 24 Dec 2026 00:48:45 GMT</pubDate>
-      <sparkle:version>945</sparkle:version>
-      <sparkle:shortVersionString>0.1.49</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.50</title>
+      <pubDate>Thu, 24 Dec 2026 14:27:43 GMT</pubDate>
+      <sparkle:version>956</sparkle:version>
+      <sparkle:shortVersionString>0.1.50</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Write any message together with an agent, not only emails and posts. Approving a draft now only means the words are right, so you can do it with no account connected, then send it, or copy it and mark it as sent. Replies work from Fastmail too, and show which email they answer.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.49/Hummingbird-0.1.49.dmg" length="35278478" type="application/octet-stream" sparkle:edSignature="JkY8Zsh4UFGKiPqmoPTF90ft7kv6nCE/xr+/hsjpsE1cgza3DX1v3kKJ0H1EMLilkLmTk0WfvYUBZSRelLmdCQ=="/>
+      <description><![CDATA[<p>Settings › Usage now shows what's using your AI allowance: each routine and agent, and each provider's model with its cost and speed. Agents can sign in to more sites, including ones like Reddit, by clicking the field they see and letting the vault fill it in.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.50/Hummingbird-0.1.50.dmg" length="35618083" type="application/octet-stream" sparkle:edSignature="/MqoCu6plR7NceSRafw9g+ltR0zi23xO3YbcyLHFruu5JZhgpigg1LtOwOc3tYkm5vCSKoKhxUzQ9DoGmUupCQ=="/>
     </item>
   </channel>
 </rss>
