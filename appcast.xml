@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.48</title>
-      <pubDate>Wed, 23 Dec 2026 21:38:47 GMT</pubDate>
-      <sparkle:version>939</sparkle:version>
-      <sparkle:shortVersionString>0.1.48</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.49</title>
+      <pubDate>Thu, 24 Dec 2026 00:48:45 GMT</pubDate>
+      <sparkle:version>945</sparkle:version>
+      <sparkle:shortVersionString>0.1.49</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Draft cards show the right email when you have several workspaces open.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.48/Hummingbird-0.1.48.dmg" length="35138132" type="application/octet-stream" sparkle:edSignature="iC+rGXSKRESX2Ih05L3KCScFUBamhNj0FI8WP/JhJ04dA0s3Kq0AsCVRfpV6viQxy//OeKI+TyWHvF/e9Dz+AA=="/>
+      <description><![CDATA[<p>Write any message together with an agent, not only emails and posts. Approving a draft now only means the words are right, so you can do it with no account connected, then send it, or copy it and mark it as sent. Replies work from Fastmail too, and show which email they answer.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.49/Hummingbird-0.1.49.dmg" length="35278478" type="application/octet-stream" sparkle:edSignature="JkY8Zsh4UFGKiPqmoPTF90ft7kv6nCE/xr+/hsjpsE1cgza3DX1v3kKJ0H1EMLilkLmTk0WfvYUBZSRelLmdCQ=="/>
     </item>
   </channel>
 </rss>
