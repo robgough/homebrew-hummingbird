@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.55</title>
-      <pubDate>Thu, 24 Dec 2026 23:23:52 GMT</pubDate>
-      <sparkle:version>997</sparkle:version>
-      <sparkle:shortVersionString>0.1.55</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.56</title>
+      <pubDate>Sat, 26 Dec 2026 11:42:01 GMT</pubDate>
+      <sparkle:version>1002</sparkle:version>
+      <sparkle:shortVersionString>0.1.56</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Calls ring: Meet now in a direct message rings the other person, with Join and Not now at the top right of the Mac. When one of you hangs up, the call ends for both.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.55/Hummingbird-0.1.55.dmg" length="35701352" type="application/octet-stream" sparkle:edSignature="bGLYtXqHoKMi6VdrQNzyEfnqmYHKLNPKCrTpYGf6FIGi97wH6ADP3p0c1/+I3d5P2TbSHIaINxdxr76PpHxBAA=="/>
+      <description><![CDATA[<p>Pinch or double-click to zoom in on pictures, and photos open the right way up.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.56/Hummingbird-0.1.56.dmg" length="35700479" type="application/octet-stream" sparkle:edSignature="kM5F87kANl2c4ZtKP8nE01YpjzUvwQtP4KJWcIJJazyyNaRxRbOWBvmg8v64Jne+2iBBNTzDWMzcDywkvwD4DA=="/>
     </item>
   </channel>
 </rss>
