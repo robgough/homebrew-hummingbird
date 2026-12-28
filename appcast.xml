@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.57</title>
-      <pubDate>Sun, 27 Dec 2026 15:01:07 GMT</pubDate>
-      <sparkle:version>1005</sparkle:version>
-      <sparkle:shortVersionString>0.1.57</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.58</title>
+      <pubDate>Mon, 28 Dec 2026 16:05:23 GMT</pubDate>
+      <sparkle:version>1008</sparkle:version>
+      <sparkle:shortVersionString>0.1.58</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Conversations open at the first message you haven't seen, and are marked read as you scroll, so your devices keep the same place.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.57/Hummingbird-0.1.57.dmg" length="35734310" type="application/octet-stream" sparkle:edSignature="Bx5NEUr1KXx2IasKZq+1PtoDylBWsEiVUT1EXlUT6omKUM5IxQN44ta9G5HePjP348Wi9CauvqOd0oHLNob9AQ=="/>
+      <description><![CDATA[<p>Name your connectors, check they're connected, give one a new token or address, and see which account each is signed in to.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.58/Hummingbird-0.1.58.dmg" length="35811482" type="application/octet-stream" sparkle:edSignature="KmDip+zAMqunuEW5tY7IZBivnQfueNhg4zF1DHX4SkzG2U5N8ADtl5U6eGLCrM5uO4QxRlkyFDsgypFvzjpaAA=="/>
     </item>
   </channel>
 </rss>
