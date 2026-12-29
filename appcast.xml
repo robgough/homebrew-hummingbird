@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.58</title>
-      <pubDate>Mon, 28 Dec 2026 16:05:23 GMT</pubDate>
-      <sparkle:version>1008</sparkle:version>
-      <sparkle:shortVersionString>0.1.58</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.59</title>
+      <pubDate>Tue, 29 Dec 2026 00:26:30 GMT</pubDate>
+      <sparkle:version>1015</sparkle:version>
+      <sparkle:shortVersionString>0.1.59</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Name your connectors, check they're connected, give one a new token or address, and see which account each is signed in to.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.58/Hummingbird-0.1.58.dmg" length="35811482" type="application/octet-stream" sparkle:edSignature="KmDip+zAMqunuEW5tY7IZBivnQfueNhg4zF1DHX4SkzG2U5N8ADtl5U6eGLCrM5uO4QxRlkyFDsgypFvzjpaAA=="/>
+      <description><![CDATA[<p>Connectors can reach services on your private network, such as Tailscale, through one of your Macs. Turn on Reach private services in Settings, Hosting on the Macs that should do it.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.59/Hummingbird-0.1.59.dmg" length="35963727" type="application/octet-stream" sparkle:edSignature="NLxeXFa25yXPIyLfMzW2WNJFZCQ7iaKl/LXpNxwTyrmB5+nNj4myHxHQTR6pbCXoRYU5aWJb3GYCPydYh0upCg=="/>
     </item>
   </channel>
 </rss>
