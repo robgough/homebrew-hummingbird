@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.62</title>
-      <pubDate>Wed, 30 Dec 2026 01:16:05 GMT</pubDate>
-      <sparkle:version>1049</sparkle:version>
-      <sparkle:shortVersionString>0.1.62</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.63</title>
+      <pubDate>Wed, 30 Dec 2026 11:59:35 GMT</pubDate>
+      <sparkle:version>1059</sparkle:version>
+      <sparkle:shortVersionString>0.1.63</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>A Skills place, so you can see and search what every agent knows how to do. Choose a backup model for when an agent's own is down. Let other AI apps give your agents work, with a key you can revoke. Routines can look for something new before they start, and helpers can use a cheaper model and have their work checked.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.62/Hummingbird-0.1.62.dmg" length="36262237" type="application/octet-stream" sparkle:edSignature="mxWZEVcpOKD3z6GvFdZw6IujqxYwjGbWU6TmRHDDmPcfOt6n9BB8Cr9smzOPKi88DIhvcVH4ReV7FUCzhynkBA=="/>
+      <description><![CDATA[<p>Share your screen in meetings: pick a window or a whole screen, and everyone in the call can see it. One person shares at a time. iPhone and iPad can watch.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.63/Hummingbird-0.1.63.dmg" length="36379011" type="application/octet-stream" sparkle:edSignature="Xj7/kwbHpBDGCC9LTDvhHjkzOX7+cAzowS3qesb/o/4RnQgbCdmwkfBbD5yRXIR2czt69uvg7+k1c3TDb+OIBg=="/>
     </item>
   </channel>
 </rss>
