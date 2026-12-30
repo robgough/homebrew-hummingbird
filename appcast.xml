@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.63</title>
-      <pubDate>Wed, 30 Dec 2026 11:59:35 GMT</pubDate>
-      <sparkle:version>1059</sparkle:version>
-      <sparkle:shortVersionString>0.1.63</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.64</title>
+      <pubDate>Wed, 30 Dec 2026 21:08:30 GMT</pubDate>
+      <sparkle:version>1063</sparkle:version>
+      <sparkle:shortVersionString>0.1.64</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Share your screen in meetings: pick a window or a whole screen, and everyone in the call can see it. One person shares at a time. iPhone and iPad can watch.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.63/Hummingbird-0.1.63.dmg" length="36379011" type="application/octet-stream" sparkle:edSignature="Xj7/kwbHpBDGCC9LTDvhHjkzOX7+cAzowS3qesb/o/4RnQgbCdmwkfBbD5yRXIR2czt69uvg7+k1c3TDb+OIBg=="/>
+      <description><![CDATA[<p>Click an agent in a chat to see what it thinks with, and open it in Settings. A new end of day email tells you about anything still unread, at most one a day; switch it off in Settings › Notifications.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.64/Hummingbird-0.1.64.dmg" length="36383329" type="application/octet-stream" sparkle:edSignature="6Onnu9jiwOR2eJqxYKUicWJz+r2MGR6CKNaXn6Lo9WhVHLdhL2iEaA9ywCZyQVpqi1yLClfsh2FSAP+exrfuBg=="/>
     </item>
   </channel>
 </rss>
