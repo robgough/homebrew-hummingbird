@@ -1,6 +1,6 @@
 cask "hummingbird" do
-  version "0.1.61"
-  sha256 "5cec709f38577a9c80bd8b05d27dc4ab7b4c68c6ee63b996c6e961bb129068e4"
+  version "0.1.62"
+  sha256 "2fc814768ebd2bf92e056940cd8bf3d1279d3a58bd1ad9f04c3bd01714bca3cf"
 
   url "https://github.com/robgough/homebrew-hummingbird/releases/download/v#{version}/Hummingbird-#{version}.dmg"
   name "Hummingbird"

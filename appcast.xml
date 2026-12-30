@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.61</title>
-      <pubDate>Tue, 29 Dec 2026 04:17:37 GMT</pubDate>
-      <sparkle:version>1029</sparkle:version>
-      <sparkle:shortVersionString>0.1.61</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.62</title>
+      <pubDate>Wed, 30 Dec 2026 01:16:05 GMT</pubDate>
+      <sparkle:version>1049</sparkle:version>
+      <sparkle:shortVersionString>0.1.62</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Changes Chief or another device makes to an agent now show straight away, and editing an agent can't undo them.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.61/Hummingbird-0.1.61.dmg" length="35984294" type="application/octet-stream" sparkle:edSignature="DFozXyovwIqDerhvrz5yb3noSkRrazI0CDQBHGV205Sw9ZBiflAu2tqslqJP/NI1gbNFxPqjgPB+OkkmcUFpCQ=="/>
+      <description><![CDATA[<p>A Skills place, so you can see and search what every agent knows how to do. Choose a backup model for when an agent's own is down. Let other AI apps give your agents work, with a key you can revoke. Routines can look for something new before they start, and helpers can use a cheaper model and have their work checked.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.62/Hummingbird-0.1.62.dmg" length="36262237" type="application/octet-stream" sparkle:edSignature="mxWZEVcpOKD3z6GvFdZw6IujqxYwjGbWU6TmRHDDmPcfOt6n9BB8Cr9smzOPKi88DIhvcVH4ReV7FUCzhynkBA=="/>
     </item>
   </channel>
 </rss>
