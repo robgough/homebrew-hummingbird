@@ -3,13 +3,13 @@
   <channel>
     <title>Hummingbird</title>
     <item>
-      <title>Hummingbird 0.1.65</title>
-      <pubDate>Wed, 30 Dec 2026 23:17:30 GMT</pubDate>
-      <sparkle:version>1068</sparkle:version>
-      <sparkle:shortVersionString>0.1.65</sparkle:shortVersionString>
+      <title>Hummingbird 0.1.66</title>
+      <pubDate>Thu, 31 Dec 2026 15:23:47 GMT</pubDate>
+      <sparkle:version>1075</sparkle:version>
+      <sparkle:shortVersionString>0.1.66</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Your assistant looks out for you: alongside new mail it now notices changes to your calendar and things left waiting for you, weighs them against everything else going on, and tells you only what matters. Useful and Don't tell me this buttons teach it what you want to hear.</p>]]></description>
-      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.65/Hummingbird-0.1.65.dmg" length="36383681" type="application/octet-stream" sparkle:edSignature="saPaQiBnA6GYKf7W9E0gX6CUYLfN4P9/o6wmS+wUYIMefdtWUf2KJsLhgZ41y+EUPcD8Fb8eiwo3pOHhU2vMCg=="/>
+      <description><![CDATA[<p>Tell your agents in plain words what to ask you about first and what they can do without asking: Settings, Approvals. Always allow on an approval now suggests a rule you can reword before saving it.</p>]]></description>
+      <enclosure url="https://github.com/robgough/homebrew-hummingbird/releases/download/v0.1.66/Hummingbird-0.1.66.dmg" length="36630615" type="application/octet-stream" sparkle:edSignature="CBKBj/iepQAJ6bEL/pITvFSj1/Be01oXnjcBdhM+YCsrqKTtVaWHsX6+6Imc/YKdefnGZqh9HYe38nybSXLvCA=="/>
     </item>
   </channel>
 </rss>
